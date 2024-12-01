@@ -1,1 +1,9 @@
 Cisco
+
+
+50.7.87.85 fw-download.ubnt.com
+50.7.87.85 fw-update.ubnt.com
+50.7.87.85 apt.artifacts.ui.com
+50.7.87.85 apt-release-candidate.artifacts.ui.com
+50.7.87.85 apt-beta.artifacts.ui.com
+50.7.87.85 fw-update.ui.com
